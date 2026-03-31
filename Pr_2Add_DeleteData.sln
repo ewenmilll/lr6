@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Pr_2Add_DeleteData", "Pr_2Add_DeleteData\Pr_2Add_DeleteData.csproj", "{43CBCF9A-6C77-4684-97E0-92695C344C44}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43CBCF9A-6C77-4684-97E0-92695C344C44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{43CBCF9A-6C77-4684-97E0-92695C344C44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{43CBCF9A-6C77-4684-97E0-92695C344C44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{43CBCF9A-6C77-4684-97E0-92695C344C44}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FE3665A7-5675-40F3-913E-3A6CDE649EBA}
+	EndGlobalSection
+EndGlobal
